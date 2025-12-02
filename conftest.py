@@ -1,6 +1,6 @@
 import pytest
 from utils.api_client import APIClient
 
-@pytest.fixture(scope="session")
+@pytest.fixture()
 def client():
     return APIClient()
